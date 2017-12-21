@@ -1,5 +1,2 @@
 # Personalisierung (CSS)
-In dem Ordner _css_ befindet sich eine _style.css_. Diese beinhaltet _Classes_, die verändert werden können. 
-Um die Änderungen sichtbar zu machen, muss entweder das Programm neu compiliert werden oder, falls noch nicht geschehen, mit _npm start_ das Programm starten. Sollte das Programm über _npm start_ schon laufen, muss das Programm einmal neu geladen werden.
-
-
+In dem Ordner „css“ befindet sich eine style.css. Diese beinhaltet Klassen, die verändert werden können. Um die Änderungen sichtbar zu machen, muss entweder das Programm neu compiliert werden oder, falls noch nicht geschehen, mit npm start das Programm gestartet werden. Sollte das Programm über npm start schon laufen, muss das Programm einmal neu geladen werden.
